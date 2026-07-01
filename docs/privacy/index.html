@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Beanster</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fbf8f3;
+      --text: #2f2923;
+      --muted: #6f655c;
+      --line: rgba(47, 41, 35, 0.14);
+      --card: rgba(255, 255, 255, 0.72);
+      --accent: #385144;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171613;
+        --text: #f4efe8;
+        --muted: #c9beb2;
+        --line: rgba(244, 239, 232, 0.18);
+        --card: rgba(255, 255, 255, 0.08);
+        --accent: #bfd8b8;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(860px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(38px, 7vw, 64px);
+      font-weight: 500;
+      font-style: italic;
+      line-height: 1.05;
+    }
+
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    h3 {
+      margin: 28px 0 8px;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 18px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 7px 0;
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      margin: 22px 0;
+    }
+
+    .lang {
+      display: inline-flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .lang a {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 12px;
+      text-decoration: none;
+    }
+
+    .zh {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Beanster / 豆子君</p>
+      <p class="meta">Last updated: July 1, 2026</p>
+      <nav class="lang" aria-label="Language links">
+        <a href="#english">English</a>
+        <a href="#chinese">中文</a>
+      </nav>
+    </header>
+
+    <section id="english">
+      <p>
+        Beanster is a coffee bean collection and brewing companion app. This Privacy Policy explains what information the app collects, how it is used, and the choices you have.
+      </p>
+
+      <h2>Information We Collect</h2>
+      <ul>
+        <li><strong>Account information:</strong> If you sign in with Apple or Google, we receive account identifiers and, depending on the provider, your name and email address.</li>
+        <li><strong>Coffee bean records:</strong> The app stores coffee bean details you create or scan, such as bean name, origin, processing method, roast level, roast date, flavor notes, remaining amount, completion status, card theme, and brewing recipe.</li>
+        <li><strong>Photos and scan content:</strong> When you choose or take coffee bag photos, the app uses them to recognize text and create bean records. Photos may be stored locally on your device for cover images. The extracted text may be sent to an AI parsing provider to help identify coffee information.</li>
+        <li><strong>Purchases:</strong> If you subscribe to Beanster Pro, Apple processes the payment and provides subscription status to the app through StoreKit.</li>
+        <li><strong>Local preferences:</strong> Brew profile, brew records, alert settings, avatar image, language, theme, and similar preferences may be stored locally on your device.</li>
+      </ul>
+
+      <h2>How We Use Information</h2>
+      <ul>
+        <li>To create and save your coffee bean collection.</li>
+        <li>To generate and adjust brewing suggestions.</li>
+        <li>To sync supported bean data across your signed-in devices.</li>
+        <li>To provide subscriptions and restore purchases.</li>
+        <li>To maintain account access and account deletion.</li>
+        <li>To improve reliability and user experience.</li>
+      </ul>
+
+      <h2>Third-Party Services</h2>
+      <p>Beanster uses third-party services to provide core functionality:</p>
+      <ul>
+        <li><strong>Supabase:</strong> Used for authentication and cloud storage of coffee bean records.</li>
+        <li><strong>Apple Sign in with Apple:</strong> Used for account sign-in when you choose Apple login.</li>
+        <li><strong>Google Sign-In:</strong> Used for account sign-in when you choose Google login.</li>
+        <li><strong>Google Gemini or compatible AI parsing providers:</strong> Used to parse extracted coffee bag text into structured bean information.</li>
+        <li><strong>Apple StoreKit:</strong> Used to manage subscriptions and purchase status.</li>
+      </ul>
+
+      <h2>Photo Processing</h2>
+      <p>
+        Beanster uses coffee bag photos only when you choose to take or select them. Text recognition happens on the device when supported. Extracted text may be sent to an AI provider for structured parsing. Beanster does not sell your photos or use them for advertising.
+      </p>
+
+      <h2>Data Storage and Sync</h2>
+      <p>
+        Coffee bean records are stored in Supabase when you are signed in. Some data, including brew profile, brew records, avatar image, alert settings, and cover images, may be stored locally on your device and may not sync across devices in the current version.
+      </p>
+
+      <h2>Data Sharing</h2>
+      <p>
+        We do not sell your personal information. Information is shared only with the service providers needed to operate the app, process sign-in, parse coffee information, store bean records, and manage subscriptions.
+      </p>
+
+      <h2>Data Retention and Deletion</h2>
+      <p>
+        You can delete individual coffee bean records in the app. You can also delete your account from the app settings. Account deletion removes your account and cloud bean records associated with that account, subject to provider processing and backup retention practices.
+      </p>
+
+      <h2>Children</h2>
+      <p>
+        Beanster is not intended to collect personal information from children. If you believe a child has provided personal information, please contact us so we can review and delete it where appropriate.
+      </p>
+
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as the app changes. The latest version will be posted on this page with an updated date.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, please contact us through the project issue page:
+        <a href="https://github.com/Macondo5000/coffeeflow/issues">https://github.com/Macondo5000/coffeeflow/issues</a>
+      </p>
+    </section>
+
+    <section id="chinese" class="zh" lang="zh-Hans">
+      <h1>隐私政策</h1>
+      <p class="meta">Beanster / 豆子君</p>
+      <p class="meta">最后更新：2026 年 7 月 1 日</p>
+
+      <p>
+        Beanster 是一款咖啡豆收藏与冲煮辅助应用。本隐私政策说明应用会收集哪些信息、如何使用这些信息，以及你可以如何管理自己的数据。
+      </p>
+
+      <h2>我们收集的信息</h2>
+      <ul>
+        <li><strong>账号信息：</strong>当你使用 Apple 或 Google 登录时，我们会收到账号标识符，并可能收到你的名称和邮箱地址，具体取决于登录服务提供方。</li>
+        <li><strong>咖啡豆记录：</strong>应用会保存你创建或扫描得到的咖啡豆信息，例如豆子名称、产地、处理法、烘焙度、烘焙日期、风味信息、剩余量、是否喝完、卡片主题和冲煮配方。</li>
+        <li><strong>照片与识别内容：</strong>当你拍摄或选择咖啡包装照片时，应用会使用这些照片识别文字并生成豆子记录。照片可能会作为封面保存在你的设备本地。提取出的文字可能会发送给 AI 解析服务，用于识别咖啡信息。</li>
+        <li><strong>购买信息：</strong>如果你订阅 Beanster Pro，付款由 Apple 处理，应用通过 StoreKit 获取订阅状态。</li>
+        <li><strong>本地偏好：</strong>冲煮偏好、冲煮记录、提醒设置、头像、语言、外观主题等信息可能会保存在你的设备本地。</li>
+      </ul>
+
+      <h2>信息用途</h2>
+      <ul>
+        <li>创建和保存你的咖啡豆收藏。</li>
+        <li>生成和调整冲煮建议。</li>
+        <li>在登录后同步支持同步的咖啡豆数据。</li>
+        <li>提供订阅和恢复购买功能。</li>
+        <li>维护账号登录和账号删除功能。</li>
+        <li>提升应用稳定性和使用体验。</li>
+      </ul>
+
+      <h2>第三方服务</h2>
+      <p>Beanster 使用以下第三方服务提供核心功能：</p>
+      <ul>
+        <li><strong>Supabase：</strong>用于账号认证和咖啡豆记录的云端存储。</li>
+        <li><strong>Apple 登录：</strong>当你选择 Apple 登录时用于账号登录。</li>
+        <li><strong>Google 登录：</strong>当你选择 Google 登录时用于账号登录。</li>
+        <li><strong>Google Gemini 或兼容的 AI 解析服务：</strong>用于将咖啡包装识别出的文字解析为结构化咖啡豆信息。</li>
+        <li><strong>Apple StoreKit：</strong>用于管理订阅和购买状态。</li>
+      </ul>
+
+      <h2>照片处理</h2>
+      <p>
+        Beanster 只会在你主动拍摄或选择照片时使用咖啡包装图片。支持时，文字识别会在设备本地进行。识别出的文字可能会发送给 AI 服务进行结构化解析。Beanster 不会出售你的照片，也不会将照片用于广告。
+      </p>
+
+      <h2>数据存储和同步</h2>
+      <p>
+        登录后，咖啡豆记录会存储在 Supabase。部分数据，包括冲煮偏好、冲煮记录、头像、提醒设置和封面图片，可能仅保存在设备本地，当前版本不一定会跨设备同步。
+      </p>
+
+      <h2>数据共享</h2>
+      <p>
+        我们不会出售你的个人信息。信息只会在运行应用所必需的范围内提供给服务提供方，用于登录、解析咖啡信息、存储豆子记录和管理订阅。
+      </p>
+
+      <h2>数据保留与删除</h2>
+      <p>
+        你可以在应用内删除单个咖啡豆记录，也可以在设置中删除账号。删除账号会移除你的账号以及与该账号关联的云端咖啡豆记录，但服务提供方的处理和备份保留规则可能仍然适用。
+      </p>
+
+      <h2>儿童隐私</h2>
+      <p>
+        Beanster 不面向儿童收集个人信息。如果你认为儿童向我们提供了个人信息，请联系我们，我们会在适当情况下进行核查和删除。
+      </p>
+
+      <h2>政策更新</h2>
+      <p>
+        我们可能会随着应用功能变化更新本隐私政策。最新版本会发布在本页面，并标明更新日期。
+      </p>
+
+      <h2>联系我们</h2>
+      <p>
+        如有隐私相关问题，请通过项目 issue 页面联系我们：
+        <a href="https://github.com/Macondo5000/coffeeflow/issues">https://github.com/Macondo5000/coffeeflow/issues</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
